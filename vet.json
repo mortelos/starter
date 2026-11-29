@@ -696,8 +696,8 @@
             "hash": "tree-v2:4bc0e2fbaea02a9469caa0f1105242dca2907278bc1fd8a3f9c6c8a2ddf920d7"
         },
         "mortelos/agent-standards": {
-            "version": "0.1.55",
-            "hash": "tree-v2:33d7ae9a1f2aefb2387ff4bc5807752e0fff989ed54d192e44e17b32334ca7f3"
+            "version": "0.1.56",
+            "hash": "tree-v2:1cd034a2baaf37c4f3ecaf16d7579624c70f3e2694cdefb7c9740bd9eb0eaf04"
         },
         "mortelos/dev-tools": {
             "version": "0.7.6",
