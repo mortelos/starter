@@ -12875,12 +12875,12 @@
         },
         {
             "name": "mortelos/agent-standards",
-            "version": "0.1.55",
+            "version": "0.1.56",
             "dist": {
                 "type": "zip",
-                "url": "https://packages.mortelos.com/dist/mortelos/agent-standards/0.1.55.zip",
-                "reference": "a9bf5e63667db706cbdb7cc325436221e885345f",
-                "shasum": "fa39c3268eb10416d8892ba5b6481dc753c3d356"
+                "url": "https://packages.mortelos.com/dist/mortelos/agent-standards/0.1.56.zip",
+                "reference": "7307b6b679738c50dce3fef005277340ed4b28ed",
+                "shasum": "cb38f9fe963417e6ae1406de1a8eed76f206dd5d"
             },
             "require": {
                 "illuminate/support": "^13.0",
@@ -12905,8 +12905,7 @@
             "license": [
                 "proprietary"
             ],
-            "description": "MortelOS-owned AI agent coding standards for Laravel portal work.",
-            "time": "2026-11-27T21:04:34+01:00"
+            "description": "MortelOS-owned AI agent coding standards for Laravel portal work."
         },
         {
             "name": "mortelos/dev-tools",
