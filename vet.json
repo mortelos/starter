@@ -696,12 +696,12 @@
             "hash": "tree-v2:4bc0e2fbaea02a9469caa0f1105242dca2907278bc1fd8a3f9c6c8a2ddf920d7"
         },
         "mortelos/agent-standards": {
-            "version": "0.1.56",
-            "hash": "tree-v2:1cd034a2baaf37c4f3ecaf16d7579624c70f3e2694cdefb7c9740bd9eb0eaf04"
+            "version": "0.1.58",
+            "hash": "tree-v2:43638433cfeb7088b8faabe8ba027ae5d6d814579a6089c9f3855571b43aff25"
         },
         "mortelos/dev-tools": {
-            "version": "0.7.6",
-            "hash": "tree-v2:90314ba294fac4eddf1007916bffd265713d4472df7b5b047fcd4fed35b3b0df"
+            "version": "0.7.7",
+            "hash": "tree-v2:de97e720787b1847f37526450652bd42510037a18221f4a1dd72c1638d731923"
         },
         "myclabs/deep-copy": {
             "version": "1.14.0",
