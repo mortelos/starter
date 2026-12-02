@@ -17,11 +17,9 @@ function twoFactorRecoveryCodes(): array
     return ['aaaaaaaaaa-1111111111', 'bbbbbbbbbb-2222222222', 'cccccccccc-3333333333'];
 }
 
-/** A user whose password is "password", with two-factor set up and confirmed. */
-function userWithTwoFactor(bool $confirmed = true): User
+/** Enables (and optionally confirms) two-factor authentication on an existing user. */
+function enableTwoFactorFor(User $user, bool $confirmed = true): User
 {
-    $user = User::factory()->create();
-
     $user->forceFill([
         'two_factor_secret' => Fortify::currentEncrypter()->encrypt((new Google2FA)->generateSecretKey()),
         'two_factor_recovery_codes' => Fortify::currentEncrypter()->encrypt(json_encode(twoFactorRecoveryCodes(), JSON_THROW_ON_ERROR)),
@@ -29,6 +27,12 @@ function userWithTwoFactor(bool $confirmed = true): User
     ])->save();
 
     return $user;
+}
+
+/** A user whose password is "password", with two-factor set up and confirmed. */
+function userWithTwoFactor(bool $confirmed = true): User
+{
+    return enableTwoFactorFor(User::factory()->create(), $confirmed);
 }
 
 /** The code the authenticator app shows right now. */

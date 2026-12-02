@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use App\Models\User;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Mortelos\Ui\Testing\LivewireMonitor;
@@ -39,11 +40,20 @@ uses(TestCase::class, RefreshDatabase::class)
  */
 function verifyAsAdmin(string $path): PendingAwaitablePage
 {
+    $admin = User::query()->where('email', 'admin@example.test')->firstOrFail();
+
+    if (! $admin->hasEnabledTwoFactorAuthentication()) {
+        enableTwoFactorFor($admin);
+    }
+
     $page = LivewireMonitor::visit('/login');
 
     $page->fill('email', 'admin@example.test')
         ->fill('password', 'password')
-        ->click('button[type="submit"]')
+        ->click('form[action$="/auth/login"] button[type="submit"]')
+        ->assertPathIs('/two-factor-challenge')
+        ->fill('code', twoFactorCode($admin))
+        ->click('form[action$="/two-factor-challenge"]:first-of-type button[type="submit"]')
         ->assertPathIs('/dashboard');
 
     if ($path !== '/dashboard') {
