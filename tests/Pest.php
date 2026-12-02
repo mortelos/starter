@@ -30,6 +30,7 @@ uses(TestCase::class, RefreshDatabase::class)
     ->beforeEach(function (): void {
         withVite();
         seed(DatabaseSeeder::class);
+        enableTwoFactorFor(User::query()->where('email', 'admin@example.test')->firstOrFail());
     })
     ->in('Browser');
 
