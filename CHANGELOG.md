@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `tests/Feature/UiGuardTest.php` fails on a `cls:` above 0.01 in a browser test unless the line says why (`UiGuard::assertNoRaisedShift()`, `mortelos/ui` 0.6.99); it runs in `composer test:arch`. `AGENTS.md` (`mortelos/agent-standards` 0.1.59) says at `row-action` how a row leaves a list without layout shift: at the click, with the rows below sliding up by `transform`. In the Livewire agent loop builders raised the limit in 28 of 180 runs, nearly all for a row that leaves a list. With it `livewire/livewire` 4.4.6 → 4.4.8 (same trusted hash as UteqOS): the kit's `$wire.$interceptMessage()` cleanup threw `messageInterceptorCallbacksByComponent.delete is not a function` on 4.4.6.
+
 - `AGENTS.md` "Before you report done": run only your own test files and `composer test:arch`, also at the end; the full suites run in CI on the pull request. Check s1 of the Livewire agent loop (04-12-2026, 36 runs) measured the end run of the full suites: the starter text took 2.0 times as long as the measured core (Claude spent 2 to 5 minutes per task in `composer test` and `composer test:browser`), with the same greens.
 
 - `AGENTS.md` "Before you report done": while building, run only your own test files and `composer test:arch`; run the full suites once at the end. The measured core of the Livewire agent loop said "run only your own test files while building"; the compact starter file had dropped it.

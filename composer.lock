@@ -4409,16 +4409,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v4.4.6",
+            "version": "v4.4.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "c6b7db7a92103ac2738e8fdc926cecc93eb67853"
+                "reference": "8d7f8fc6138274a2f3384c9db354ca012215a259"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/c6b7db7a92103ac2738e8fdc926cecc93eb67853",
-                "reference": "c6b7db7a92103ac2738e8fdc926cecc93eb67853",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/8d7f8fc6138274a2f3384c9db354ca012215a259",
+                "reference": "8d7f8fc6138274a2f3384c9db354ca012215a259",
                 "shasum": ""
             },
             "require": {
@@ -4473,7 +4473,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v4.4.6"
+                "source": "https://github.com/livewire/livewire/tree/v4.4.8"
             },
             "funding": [
                 {
@@ -4481,7 +4481,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-21T18:51:23+00:00"
+            "time": "2026-10-21T12:53:46+00:00",
+            "published-time": "2026-10-21T14:02:22+00:00"
         },
         {
             "name": "masterminds/html5",
@@ -4809,12 +4810,12 @@
         },
         {
             "name": "mortelos/ui",
-            "version": "0.6.84",
+            "version": "0.6.99",
             "dist": {
                 "type": "zip",
-                "url": "https://packages.mortelos.com/dist/mortelos/ui/0.6.84.zip",
-                "reference": "5d16a1ac25a2e849af0556eb223024496fc9ed04",
-                "shasum": "f5ee1fa4239c1c80f56c31e7c5f9ca5f85f17309"
+                "url": "https://packages.mortelos.com/dist/mortelos/ui/0.6.99.zip",
+                "reference": "d981770e307ae537bd317f809df173f7b7abe705",
+                "shasum": "77601ec5585d23349c9644a76b8b6fc42524275c"
             },
             "require": {
                 "illuminate/support": "^13.0",
@@ -4841,7 +4842,8 @@
             "license": [
                 "proprietary"
             ],
-            "description": "Reusable UI primitives for MortelOS starter and packages"
+            "description": "Reusable UI primitives for MortelOS starter and packages",
+            "time": "2026-12-04T20:00:22+01:00"
         },
         {
             "name": "nesbot/carbon",
@@ -12875,12 +12877,12 @@
         },
         {
             "name": "mortelos/agent-standards",
-            "version": "0.1.58",
+            "version": "0.1.59",
             "dist": {
                 "type": "zip",
-                "url": "https://packages.mortelos.com/dist/mortelos/agent-standards/0.1.58.zip",
-                "reference": "045042f12e6a2240f7dad72ff917c4cc470194fe",
-                "shasum": "2bbb104c38de1ad4db9e11335579ca9425c110fb"
+                "url": "https://packages.mortelos.com/dist/mortelos/agent-standards/0.1.59.zip",
+                "reference": "5d74b4a275e6791f8d1a5cbb5e0038b4017c9940",
+                "shasum": "c064677783cf022e1df6abc2c0e102f96f7b71fd"
             },
             "require": {
                 "illuminate/support": "^13.0",
@@ -12905,7 +12907,8 @@
             "license": [
                 "proprietary"
             ],
-            "description": "MortelOS-owned AI agent coding standards for Laravel portal work."
+            "description": "MortelOS-owned AI agent coding standards for Laravel portal work.",
+            "time": "2026-12-04T20:14:44+01:00"
         },
         {
             "name": "mortelos/dev-tools",
