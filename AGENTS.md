@@ -18,7 +18,7 @@ Each rule in the MortelOS block below has a name. Search the full text named at 
 1. `composer test:arch` (UiGuard, ArchGuard, OutletsGuard, CodeLanguageGuard) is green. Fix each Livewire or UI hint it prints.
 2. Every screen you touched has a browser test (copy `tests/Browser/UsersVerifyTest.php`; `verifyAsAdmin()` in `tests/Pest.php` signs in) that opens it with `LivewireMonitor::visit()` and declares each interaction with `LivewireMonitor::expect(...)`: the POSTs it may send and the island when one is used.
 3. Every list has a `PageWeight::perItem(...)->bounded(200)` test (see `tests/Feature/PageWeightTest.php`).
-4. While building, run only your own test files and `composer test:arch`. Run the full suites once, at the end: `composer test`, `composer test:browser` (after `npm run build`; once per machine `npx playwright install chromium`), `php artisan starter:doctor` and `vendor/bin/pint --dirty` pass. Never loosen a budget or a guard to make a test pass.
+4. Run only your own test files and `composer test:arch`, while building and at the end (run `npm run build` first when you changed JS or CSS; once per machine `npx playwright install chromium`). `php artisan starter:doctor` and `vendor/bin/pint --dirty` pass. The full suites (`composer test`, `composer test:browser`) run in CI on the pull request; run them yourself only when CI failed on them or the user asks. Never loosen a budget or a guard to make a test pass.
 
 <!-- mortelos-agent-rules:mode=compact -->
 <!-- mortelos-agent-rules:start -->
