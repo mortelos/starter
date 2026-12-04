@@ -17,3 +17,7 @@ it('keeps all app-owned code on the kit', function () {
         base_path('tests'),
     );
 });
+
+it('keeps the layout shift limit of browser tests at 0.01', function () {
+    UiGuard::assertNoRaisedShift(base_path('tests'));
+});
