@@ -178,8 +178,8 @@
             "hash": "tree-v2:92c3ec7c6008986ba28d313f71d8bfcb479f713603de2993c5571c6a5b260821"
         },
         "livewire/livewire": {
-            "version": "v4.4.6",
-            "hash": "tree-v2:b10e73cd6ec5fdc0ae62ddb970a7b4a225f2d8ef943295cef233d8ade44bdcd8"
+            "version": "v4.4.8",
+            "hash": "tree-v2:ba227b9c0fa25ee3d5ea715216a41bf70d845016dbf25a3cb2cde91e7e4b3014"
         },
         "masterminds/html5": {
             "version": "2.11.0",
