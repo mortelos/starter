@@ -12877,12 +12877,12 @@
         },
         {
             "name": "mortelos/agent-standards",
-            "version": "0.1.60",
+            "version": "0.1.61",
             "dist": {
                 "type": "zip",
-                "url": "https://packages.mortelos.com/dist/mortelos/agent-standards/0.1.60.zip",
-                "reference": "07acc92ac9feed08eb1fc8f30532693453110fa2",
-                "shasum": "ea39ed345f27b07d0a94a070a968e1299f9014b1"
+                "url": "https://packages.mortelos.com/dist/mortelos/agent-standards/0.1.61.zip",
+                "reference": "b36eb2a3a3eaccefde5d44b1bd355723dd0bdd6e",
+                "shasum": "8a5b55912d4117ce6e0db17141182c33fe657720"
             },
             "require": {
                 "illuminate/support": "^13.0",
